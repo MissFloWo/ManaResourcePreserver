@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Mana Resource Preserver</name>
+  <author>MissFloWo</author>
+  <packageId>MissFloWo.ManaResourcePreserver</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>Compatibility patch for ISEKAI RPG LEVEL UP resources. Prevents Mana Odyssey spell damage, including tracked delayed explosions, from damaging the listed mana resources and runes. Other damage continues to work normally.</description>
+</ModMetaData>
+
